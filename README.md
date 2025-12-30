@@ -1,6 +1,8 @@
 # TestGoogleMap
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.10.
+ 
+## Can test Regex on [Redex.com](https://regex101.com/)
 
 ## Development server
 

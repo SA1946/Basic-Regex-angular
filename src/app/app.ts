@@ -1,12 +1,13 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import {Component} from '@angular/core';
+import {StoresCreate} from './compoments/stores-create/stores-create';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [StoresCreate],
+  standalone: true,
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('test-google-map');
+
 }
